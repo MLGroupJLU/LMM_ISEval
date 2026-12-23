@@ -80,14 +80,11 @@ python evaluation\evaluate.py --model_folder <model_responses> --model_name <mod
 
 ## Citation
 ```
-@misc{yang2025largemultimodalmodelsactively,
-      title={Can Large Multimodal Models Actively Recognize Faulty Inputs? A Systematic Evaluation Framework of Their Input Scrutiny Ability}, 
-      author={Haiqi Yang and Jinzhe Li and Gengxu Li and Yi Chang and Yuan Wu},
-      year={2025},
-      eprint={2508.04017},
-      archivePrefix={arXiv},
-      primaryClass={cs.CV},
-      url={https://arxiv.org/abs/2508.04017}, 
+@article{li2025can,
+  title={Can large multimodal models actively recognize faulty inputs? a systematic evaluation framework of their input scrutiny ability},
+  author={Li, Gengxu and Yang, Haiqi and Li, Jinzhe and Wu, Yuan and Chang, Yi},
+  journal={arXiv preprint arXiv:2508.04017v2},
+  year={2025}
 }
 ```
 Please cite our paper if you find our research and code useful.
